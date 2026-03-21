@@ -1,3 +1,2 @@
-<img width="400" height="15" alt="image" src="https://github.com/user-attachments/assets/78900410-b23e-4738-8e9e-3497bd5961d8" />
-
-                                             hii thanks for click in ^_^
+<img width="474" height="73" alt="image" src="https://github.com/user-attachments/assets/8e54fe69-42e3-4b24-9cde-40b134a78187" />
+hii
