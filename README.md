@@ -17,4 +17,4 @@ THE BEATLES: SERIOUSLY SHIPPING ANY BEATLES, TURNING ANY BEATLES INTO TWINK BECA
 Proper introduction:
 
 Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i enjoy cosplaying:)) i don't mind if you're problematic or anything as long as you respect privacy and bounderies. And no please don't ship me with any of my friends because me and them sit close in ponytown thats really weird ^^". Im already taken by someone else so thank you for understanding:) i don't mind to be your friends so don't be shy! im kinda introvert so i don't interact a lot ^^ 
-<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/aadcc223-b4b4-40fb-b5b3-affd85e9c8ff" />
+<img width="400" height="4000" alt="image" src="https://github.com/user-attachments/assets/aadcc223-b4b4-40fb-b5b3-affd85e9c8ff" />
