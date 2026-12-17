@@ -1,5 +1,4 @@
-![Uploading image.png…]()
-
+<img width="2048" height="293" alt="image" src="https://github.com/user-attachments/assets/89a1d3bd-090b-4148-899a-35f00780c509" />
 
 FOR PONYTOWN, READ BEFORE INTERACT WITH ME:
 
