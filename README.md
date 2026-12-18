@@ -39,9 +39,8 @@ Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i en
 
 𝑖𝑓 𝑦𝑜𝑢 𝑤𝑎𝑛𝑡 𝑡𝑜 𝑘𝑛𝑜𝑤 𝑚𝑒 𝑚𝑜𝑟𝑒!
 
-:    https://rickitikitiki.straw.page
+:    https://rickitikitiki.straw.page  (𝚋𝚎𝚜𝚝 𝚟𝚒𝚎𝚠 𝚘𝚗 𝚙𝚌 ^^♡⸝⸝)
 
-𝚋𝚎𝚜𝚝 𝚟𝚒𝚎𝚠 𝚘𝚗 𝚙𝚌 ^^♡⸝⸝
 
 :    https://cake.avris.it/rB3
 
