@@ -54,6 +54,12 @@ Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i en
 
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ 
 
+<img width="60" height="65" alt="image" src="https://github.com/user-attachments/assets/089a3edb-82fc-486a-ba29-c52135101511" />
+
+
 𓍯𓂃𓏧♡ <img width="94" height="94" alt="image" src="https://github.com/user-attachments/assets/4b14d7e5-c43a-46f7-af3a-f733d54c8bf4" /> <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/3e0212d3-6250-492c-9b86-e3aaffd110fd" /> 𓍯𓂃 ı ʟơʋє ɱʎ ɓơʎƒʀıєɲɗ Pąŋƈąƙɛ 5201314 .ᐟ (˶ᵔ ᵕ ᵔ˶) ‹𝟹 ֺּׅ𓏽⑅
 
-꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑
+𝑇ℎ𝑎𝑛𝑘𝑠 𝐹𝑜𝑟 𝑅𝑒𝑎𝑑𝑖𝑛𝑔!
+
+<img width="1812" height="168" alt="image" src="https://github.com/user-attachments/assets/ec0f2fd5-a9b9-467c-a5ac-c2546b35622c" />
+
