@@ -12,7 +12,7 @@
 
 <img width="400" height="32" alt="image" src="https://github.com/user-attachments/assets/e20dc26d-43e6-4675-8512-d397e149b3ed" />
 
-FANDOMS DO NOT INTERACT:
+FANDOMS 𝑫𝑶 𝑵𝑶𝑻 𝑰𝑵𝑻𝑬𝑹𝑨𝑪𝑻:
 
 GUTS AND BLACKPOWDER + HOTLINE MIAMI 1-2 : SHIP ANY NPCS/CHARACTER (I DON'T MIND IF ITS OC X OC.)
 
