@@ -2,7 +2,7 @@
 
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/eee99ad5-b244-4c1f-9888-d1fdca7ece9b" /><img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/f12912ef-7c06-4c58-ab2e-ef6972a3c0d6" /> ּ֯ . ❥ ּ֯ ┆꒰ ᶠᵒʳ ⁱ ʲᵘˢᵗ ᵗʰʳᵉʷ ᵒᵘᵗ ᵗʰᵉ ˡᵒᵛᵉ ᵒᶠ ᵐʸ ᵈʳᵉᵃᵐˢ ʰᵉ ⁱˢ ⁱⁿ ᵐʸ ᵉʸᵉˢ ʰᵉ ⁱˢ ⁱⁿ ᵐʸ ᵉᵃʳˢ ʰᵉ ⁱˢ ⁱⁿ ᵐʸ ᵇˡᵒᵒᵈ ʰᵉ ⁱˢ ⁱⁿ ᵐʸ ᵗᵉᵃʳˢ ⁱ ᵇʳᵉᵃᵗʰᵉ ˡᵒᵛᵉ ᵃⁿᵈ ˢᵉᵉ ʰⁱᵐ ᵉᵛᵉʳʸᵈᵃʸ ᵉᵛᵉⁿ ᵗʰᵒᵘᵍʰ ᵐʸ ˡᵒᵛᵉ ⁱˢ ᵃ ʷᵒʳˡᵈ ᵃʷᵃʸ ⭑.ᐟ ꒱
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/eee99ad5-b244-4c1f-9888-d1fdca7ece9b" /><img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/f12912ef-7c06-4c58-ab2e-ef6972a3c0d6" /> ּ֯ .𝄞۫ ׅ ּ֯ ┆꒰ 𝐹𝑜𝑟 𝐼 𝑗𝑢𝑠𝑡 𝑡ℎ𝑟𝑒𝑤 𝑜𝑢𝑡 𝑡ℎ𝑒 𝑙𝑜𝑣𝑒 𝑜𝑓 𝑚𝑦 𝑑𝑟𝑒𝑎𝑚𝑠 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑒𝑦𝑒𝑠, ℎ𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑒𝑎𝑟𝑠 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑏𝑙𝑜𝑜𝑑, ℎ𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑡𝑒𝑎𝑟𝑠 𝐼 𝑏𝑟𝑒𝑎𝑡ℎ𝑒 𝑙𝑜𝑣𝑒, 𝑎𝑛𝑑 𝑠𝑒𝑒 ℎ𝑖𝑚 𝑒𝑣𝑒𝑟𝑦𝑑𝑎𝑦 𝐸𝑣𝑒𝑛 𝑡ℎ𝑜𝑢𝑔ℎ 𝑚𝑦 𝑙𝑜𝑣𝑒 𝑖𝑠 𝑎 𝑤𝑜𝑟𝑙𝑑 𝑎𝑤𝑎𝑦 ⭑.ᐟ ꒱
 
 
 
