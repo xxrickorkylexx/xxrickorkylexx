@@ -1,5 +1,11 @@
 <img width="2048" height="293" alt="image" src="https://github.com/user-attachments/assets/89a1d3bd-090b-4148-899a-35f00780c509" />
 
+. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
+
+⤷ ゛𝑫𝑶 𝑵𝑶𝑻 𝑪𝑶𝑷𝒀 𝑨𝑵𝒀 𝑶𝑭 𝑴𝒀 𝑷𝑶𝑵𝑰𝑬𝑺, 𝑶𝑵𝑳𝒀 𝑰𝑭 𝒀𝑶𝑼 𝑨𝑹𝑬 𝑰𝑵𝑺𝑷𝑰𝑹𝑬𝑫 𝑩𝒀 𝑰𝑻.ᐟ.ᐟ ˎˊ˗
+
+. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
+
 𝑭𝑶𝑹 𝑷𝑶𝑵𝒀𝑻𝑶𝑾𝑵, READ BEFORE INTERACT WITH ME:
 
 𝑫𝑶 𝑵𝑶𝑻 𝑰𝑵𝑻𝑬𝑹𝑨𝑪𝑻 IF YOURE "</3" USER, COPYCAT, JUST TO RAGEBAIT ME BECAUSE OF MY COSPLAYS/PONIES, RANDOMLY SIMPING ON ME, DITRECT MESSAGE ME JUST TO SEND ME RANDOM PARTY/DISCORD LINK INVITES, ASKING PERSONAL INFORMATION LIKE WHERE IM FROM OR MY AGE (IM HERE TO HANGOUT WITH FRIENDS OR MAKE FRIENDS NOT DATING.), MAKING DIRTY JOKES WHEN WE'RE NOT EVEN FRIEND.
@@ -16,7 +22,7 @@ THE BEATLES: SERIOUSLY SHIPPING ANY BEATLES, TURNING ANY BEATLES INTO TWINK BECA
 
 Proper introduction:
 
-Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i enjoy cosplaying:)) i don't mind if you're problematic or anything as long as you respect privacy and bounderies. And no please don't ship me with any of my friends because me and them sit close in ponytown thats really weird ^^". Im already taken by someone else so thank you for understanding:) i don't mind to be your friends so don't be shy! im kinda introvert so i don't interact a lot ^^ 
+Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i enjoy cosplaying:)) i don't mind if you're problematic or anything as long as you respect privacy and bounderies. And no please don't ship me with any of my friends because me and them sit close in ponytown thats really weird ^^". Im already taken by someone else so thank you for understanding:) i don't mind to be your friends so don't be shy! im kinda introvert so i don't interact a lot^^. 
 
 <img width="94" height="94" alt="image" src="https://github.com/user-attachments/assets/4b14d7e5-c43a-46f7-af3a-f733d54c8bf4" />
 I love my boyfriend 5201314 ^^
