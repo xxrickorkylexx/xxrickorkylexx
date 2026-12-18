@@ -52,9 +52,10 @@ Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i en
 
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ 
+<img width="1812" height="168" alt="image" src="https://github.com/user-attachments/assets/846ee11d-cd64-47ab-a291-bd89bd2ce56a" />
 
-<img width="60" height="65" alt="image" src="https://github.com/user-attachments/assets/089a3edb-82fc-486a-ba29-c52135101511" />
+
+<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/089a3edb-82fc-486a-ba29-c52135101511" />
 
 
 𓍯𓂃𓏧♡ <img width="94" height="94" alt="image" src="https://github.com/user-attachments/assets/4b14d7e5-c43a-46f7-af3a-f733d54c8bf4" /> <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/3e0212d3-6250-492c-9b86-e3aaffd110fd" /> 𓍯𓂃 ı ʟơʋє ɱʎ ɓơʎƒʀıєɲɗ Pąŋƈąƙɛ 5201314 .ᐟ (˶ᵔ ᵕ ᵔ˶) ‹𝟹 ֺּׅ𓏽⑅
