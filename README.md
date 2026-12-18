@@ -1,13 +1,14 @@
 <img width="2048" height="293" alt="image" src="https://github.com/user-attachments/assets/89a1d3bd-090b-4148-899a-35f00780c509" />
 
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
-𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡
 
 ⤷ ゛𝑫𝑶 𝑵𝑶𝑻 𝑪𝑶𝑷𝒀 𝑨𝑵𝒀 𝑶𝑭 𝑴𝒀 𝑷𝑶𝑵𝑰𝑬𝑺, 𝑶𝑵𝑳𝒀 𝑰𝑭 𝒀𝑶𝑼 𝑨𝑹𝑬 𝑰𝑵𝑺𝑷𝑰𝑹𝑬𝑫 𝑩𝒀 𝑰𝑻.ᐟ.ᐟ ˎˊ˗
 
 . ݁₊ ⊹ . ݁ 𓍢ִ໋⋆🎞️ ༘⋆ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ 𓍢ִ໋⋆🎞️ ༘⋆ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ 𓍢ִ໋⋆🎞️ ༘⋆ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ 𓍢ִ໋⋆🎞️ ༘⋆ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ 𓍢ִ໋⋆🎞️ ༘⋆ ݁ . ⊹ ₊ ݁.
 
 𝑭𝑶𝑹 𝑷𝑶𝑵𝒀𝑻𝑶𝑾𝑵, READ BEFORE INTERACT WITH ME:
+
+𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡
 
 𝑫𝑶 𝑵𝑶𝑻 𝑰𝑵𝑻𝑬𝑹𝑨𝑪𝑻 IF YOURE "</3" USER, COPYCAT, JUST TO RAGEBAIT ME BECAUSE OF MY COSPLAYS/PONIES, RANDOMLY SIMPING ON ME, DITRECT MESSAGE ME JUST TO SEND ME RANDOM PARTY/DISCORD LINK INVITES, ASKING PERSONAL INFORMATION LIKE WHERE IM FROM OR MY AGE (IM HERE TO HANGOUT WITH FRIENDS OR MAKE FRIENDS NOT DATING.), MAKING DIRTY JOKES WHEN WE'RE NOT EVEN FRIEND.
 
