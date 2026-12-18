@@ -2,7 +2,7 @@
 
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/eee99ad5-b244-4c1f-9888-d1fdca7ece9b" /><img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/f12912ef-7c06-4c58-ab2e-ef6972a3c0d6" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/eee99ad5-b244-4c1f-9888-d1fdca7ece9b" /><img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/f12912ef-7c06-4c58-ab2e-ef6972a3c0d6" /> ּ֯ . ❥ ּ֯ ┆꒰ ᶠᵒʳ ⁱ ʲᵘˢᵗ ᵗʰʳᵉʷ ᵒᵘᵗ ᵗʰᵉ ˡᵒᵛᵉ ᵒᶠ ᵐʸ ᵈʳᵉᵃᵐˢ ʰᵉ ⁱˢ ⁱⁿ ᵐʸ ᵉʸᵉˢ ʰᵉ ⁱˢ ⁱⁿ ᵐʸ ᵉᵃʳˢ ʰᵉ ⁱˢ ⁱⁿ ᵐʸ ᵇˡᵒᵒᵈ ʰᵉ ⁱˢ ⁱⁿ ᵐʸ ᵗᵉᵃʳˢ ⁱ ᵇʳᵉᵃᵗʰᵉ ˡᵒᵛᵉ ᵃⁿᵈ ˢᵉᵉ ʰⁱᵐ ᵉᵛᵉʳʸᵈᵃʸ ᵉᵛᵉⁿ ᵗʰᵒᵘᵍʰ ᵐʸ ˡᵒᵛᵉ ⁱˢ ᵃ ʷᵒʳˡᵈ ᵃʷᵃʸ ⭑.ᐟ ꒱
 
 
 
