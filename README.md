@@ -52,7 +52,8 @@ Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i en
 
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
-<img width="1812" height="168" alt="image" src="https://github.com/user-attachments/assets/846ee11d-cd64-47ab-a291-bd89bd2ce56a" />
+![Uploading image.png…]()
+
 
 
 <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/089a3edb-82fc-486a-ba29-c52135101511" />
