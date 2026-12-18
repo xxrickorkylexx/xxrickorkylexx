@@ -18,7 +18,7 @@ GUTS AND BLACKPOWDER + HOTLINE MIAMI 1-2 : SHIP ANY NPCS/CHARACTER (I DON'T MIND
 
 THE BEATLES: SERIOUSLY SHIPPING ANY BEATLES, TURNING ANY BEATLES INTO TWINK BECAUSE ITS YOUR "STYLE".
 
-<img width="540" height="30" alt="image" src="https://github.com/user-attachments/assets/de1f35b1-15b6-4575-b1f7-c2ba5a91d6f1" /><img width="540" height="30" alt="image" src="https://github.com/user-attachments/assets/de1f35b1-15b6-4575-b1f7-c2ba5a91d6f1" />
+<img width="540" height="30" alt="image" src="https://github.com/user-attachments/assets/de1f35b1-15b6-4575-b1f7-c2ba5a91d6f1" /><img width="240" height="30" alt="image" src="https://github.com/user-attachments/assets/de1f35b1-15b6-4575-b1f7-c2ba5a91d6f1" />
 
 Proper introduction:
 
