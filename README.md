@@ -38,9 +38,13 @@ THE BEATLES: SERIOUSLY SHIPPING ANY BEATLES, TURNING ANY BEATLES INTO TWINK BECA
 
 Proper introduction:
 
-PRONOUNS: HE/HIM , THEY/THEM , ORANGE/ORANGESELF(joke)
+𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡
+
+𝑃𝑅𝑂𝑁𝑂𝑈𝑁𝑆: 𝐻𝐸/𝐻𝐼𝑀 , 𝑇𝐻𝐸𝑌/𝑇𝐻𝐸𝑀 , 𝑂𝑅𝐴𝑁𝐺𝐸/𝑂𝑅𝐴𝑁𝐺𝐸𝑆𝐸𝐿𝐹(𝑗𝑜𝑘𝑒)
 
 Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i enjoy cosplaying:)) i don't mind if you're problematic or anything as long as you respect privacy and bounderies. And no please don't ship me with any of my friends because me and them sit close in ponytown thats really weird ^^". Im already taken by someone else so thank you for understanding:) i don't mind to be your friends so don't be shy! im kinda introvert so i don't interact a lot^^. Please also know that i won't give out my discord, instagarm, tiktok user that easily unless we're talking a lot for days and being really good friends.
+
+𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡
 
 𝑖𝑓 𝑦𝑜𝑢 𝑤𝑎𝑛𝑡 𝑡𝑜 𝑘𝑛𝑜𝑤 𝑚𝑒 𝑚𝑜𝑟𝑒!
 
