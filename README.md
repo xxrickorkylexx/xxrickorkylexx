@@ -38,7 +38,7 @@ THE BEATLES: SERIOUSLY SHIPPING ANY BEATLES, TURNING ANY BEATLES INTO TWINK BECA
 
 Proper introduction:
 
-𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡
+꒰১ ໒꒱𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡
 
 𝑃𝑅𝑂𝑁𝑂𝑈𝑁𝑆: 𝐻𝐸/𝐻𝐼𝑀 , 𝑇𝐻𝐸𝑌/𝑇𝐻𝐸𝑀 , 𝑂𝑅𝐴𝑁𝐺𝐸/𝑂𝑅𝐴𝑁𝐺𝐸𝑆𝐸𝐿𝐹(𝑗𝑜𝑘𝑒)
 
