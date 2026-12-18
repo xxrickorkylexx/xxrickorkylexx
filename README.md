@@ -17,6 +17,8 @@
 
 𝐶+𝐻 𝑓𝑟𝑒𝑒𝑙𝑦! 𝑑𝑖𝑡𝑟𝑒𝑐𝑡 𝑚𝑒𝑠𝑠𝑎𝑔𝑒 𝑓𝑟𝑒𝑒𝑙𝑦, 𝑏𝑢𝑡 𝑤𝑖𝑡ℎ 𝑐𝑎𝑢𝑡𝑖𝑜𝑛! . 
 
+ㅤ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ✩♬ ₊˚.🎧⋆☾⋆⁺₊✧۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱
+
 𝑫𝑶 𝑵𝑶𝑻 𝑰𝑵𝑻𝑬𝑹𝑨𝑪𝑻 IF YOURE "</3" USER, COPYCAT, JUST TO RAGEBAIT ME BECAUSE OF MY COSPLAYS/PONIES, RANDOMLY SIMPING ON ME, DITRECT MESSAGE ME JUST TO SEND ME RANDOM PARTY/DISCORD LINK INVITES, ASKING PERSONAL INFORMATION LIKE WHERE IM FROM OR MY AGE (IM HERE TO HANGOUT WITH FRIENDS OR MAKE FRIENDS NOT DATING.) WHEN WE JUST STARTED TALKING, MAKING DIRTY JOKES WHEN WE'RE NOT EVEN FRIEND.
 
 <img width="400" height="32" alt="image" src="https://github.com/user-attachments/assets/e20dc26d-43e6-4675-8512-d397e149b3ed" /><img width="400" height="32" alt="image" src="https://github.com/user-attachments/assets/e20dc26d-43e6-4675-8512-d397e149b3ed" />
