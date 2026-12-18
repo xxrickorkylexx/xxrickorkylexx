@@ -2,7 +2,7 @@
 
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
-https://cake.avris.it/rB3 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/eee99ad5-b244-4c1f-9888-d1fdca7ece9b" /><img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/f12912ef-7c06-4c58-ab2e-ef6972a3c0d6" /> ּ֯ .𝄞۫ ׅ ּ֯ ┆꒰ 𝐹𝑜𝑟 𝐼 𝑗𝑢𝑠𝑡 𝑡ℎ𝑟𝑒𝑤 𝑜𝑢𝑡 𝑡ℎ𝑒 𝑙𝑜𝑣𝑒 𝑜𝑓 𝑚𝑦 𝑑𝑟𝑒𝑎𝑚𝑠, 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑒𝑦𝑒𝑠, 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑒𝑎𝑟𝑠, 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑏𝑙𝑜𝑜𝑑, 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑡𝑒𝑎𝑟𝑠, 𝐼 𝑏𝑟𝑒𝑎𝑡ℎ𝑒 𝑙𝑜𝑣𝑒, 𝑎𝑛𝑑 𝑠𝑒𝑒 ℎ𝑖𝑚 𝑒𝑣𝑒𝑟𝑦𝑑𝑎𝑦 𝑒𝑣𝑒𝑛 𝑡ℎ𝑜𝑢𝑔ℎ 𝑚𝑦 𝑙𝑜𝑣𝑒 𝑖𝑠 𝑎 𝑤𝑜𝑟𝑙𝑑 𝑎𝑤𝑎𝑦 ⭑.ᐟ ꒱
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/eee99ad5-b244-4c1f-9888-d1fdca7ece9b" /><img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/f12912ef-7c06-4c58-ab2e-ef6972a3c0d6" /> ּ֯ .𝄞۫ ׅ ּ֯ ┆꒰ 𝐹𝑜𝑟 𝐼 𝑗𝑢𝑠𝑡 𝑡ℎ𝑟𝑒𝑤 𝑜𝑢𝑡 𝑡ℎ𝑒 𝑙𝑜𝑣𝑒 𝑜𝑓 𝑚𝑦 𝑑𝑟𝑒𝑎𝑚𝑠, 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑒𝑦𝑒𝑠, 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑒𝑎𝑟𝑠, 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑏𝑙𝑜𝑜𝑑, 𝐻𝑒 𝑖𝑠 𝑖𝑛 𝑚𝑦 𝑡𝑒𝑎𝑟𝑠, 𝐼 𝑏𝑟𝑒𝑎𝑡ℎ𝑒 𝑙𝑜𝑣𝑒, 𝑎𝑛𝑑 𝑠𝑒𝑒 ℎ𝑖𝑚 𝑒𝑣𝑒𝑟𝑦𝑑𝑎𝑦 𝑒𝑣𝑒𝑛 𝑡ℎ𝑜𝑢𝑔ℎ 𝑚𝑦 𝑙𝑜𝑣𝑒 𝑖𝑠 𝑎 𝑤𝑜𝑟𝑙𝑑 𝑎𝑤𝑎𝑦 ⭑.ᐟ ꒱
 
 
 
@@ -37,11 +37,14 @@ PRONOUNS: HE/HIM , THEY/THEM , ORANGE/ORANGESELF(joke)
 
 Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i enjoy cosplaying:)) i don't mind if you're problematic or anything as long as you respect privacy and bounderies. And no please don't ship me with any of my friends because me and them sit close in ponytown thats really weird ^^". Im already taken by someone else so thank you for understanding:) i don't mind to be your friends so don't be shy! im kinda introvert so i don't interact a lot^^. Please also know that i won't give out my discord, instagarm, tiktok user that easily unless we're talking a lot for days and being really good friends.
 
-ℎ𝑒𝑟𝑒'𝑠 𝑆𝑡𝑟𝑎𝑤𝑝𝑎𝑔𝑒 𝑖𝑓 𝑦𝑜𝑢 𝑤𝑎𝑛𝑡 𝑡𝑜 𝑘𝑛𝑜𝑤 𝑚𝑒 𝑚𝑜𝑟𝑒!
+𝑖𝑓 𝑦𝑜𝑢 𝑤𝑎𝑛𝑡 𝑡𝑜 𝑘𝑛𝑜𝑤 𝑚𝑒 𝑚𝑜𝑟𝑒!
 
 :    https://rickitikitiki.straw.page
 
 𝚋𝚎𝚜𝚝 𝚟𝚒𝚎𝚠 𝚘𝚗 𝚙𝚌 ^^♡⸝⸝
+
+:    https://cake.avris.it/rB3
+
 
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
