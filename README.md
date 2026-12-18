@@ -50,9 +50,8 @@ Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i en
 :    https://cake.avris.it/rB3
 
 
-﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+<img width="958" height="60" alt="image" src="https://github.com/user-attachments/assets/5b28b488-af6f-499f-8deb-a373f6b5b6d8" />
 
-<img width="1024" height="200" alt="image" src="https://github.com/user-attachments/assets/8e223228-8a97-4bee-b7b8-3a0ccec3043f" />
 
 
 <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/089a3edb-82fc-486a-ba29-c52135101511" />
