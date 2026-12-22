@@ -48,7 +48,7 @@ Proper introduction:
 
 𝐿𝐴𝑁𝐺𝑈𝐴𝐺𝐸: 𝑪𝑵 / 𝑬𝑵𝑮!
 
-Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i enjoy cosplaying:)) i don't mind if you're problematic or anything as long as you respect privacy and bounderies. And no please don't ship me with any of my friends because me and them sit close in ponytown thats really weird ^^". Im already taken by someone else so thank you for understanding:) i don't mind to be your friends so don't be shy! im kinda introvert so i don't interact a lot^^. Please also know that i won't give out my discord, instagarm, tiktok user that easily unless we're talking a lot for days and being really good friends.
+Hii thanks for reading my Github ^^, im in many fandoms and i enjoy cosplaying:)) i don't mind if you're problematic or anything as long as you respect privacy and bounderies. And no please don't ship me with any of my friends because me and them sit close in ponytown thats really weird ^^". Im already taken by someone else so thank you for understanding:) i don't mind to be your friends so don't be shy! im kinda introvert so i don't interact a lot^^. Please also know that i won't give out my discord, instagarm, tiktok user that easily unless we're talking a lot for days and being really good friends.
 
 MAIN INTERESTS: Hotline miami, Guts and blackpower, The Beatles (still new), jjba (still new), TF2, madness combat, No Means Nothing.
 
