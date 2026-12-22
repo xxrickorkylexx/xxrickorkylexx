@@ -30,9 +30,11 @@ FANDOMS 𝑫𝑶 𝑵𝑶𝑻 𝑰𝑵𝑻𝑬𝑹𝑨𝑪𝑻:
 𓏵‧₊˚ ┊
 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡
 
-GUTS AND BLACKPOWDER + HOTLINE MIAMI 1-2 : SHIP ANY NPCS/CHARACTER (I DON'T MIND IF ITS OC X OC.)
+GUTS AND BLACKPOWDER + HOTLINE MIAMI 1-2 : SHIP ANY NPCS/CHARACTER (I DON'T MIND IF ITS OC X OC. I CAN ACCEPT IF ITS YUME)
 
 THE BEATLES: SERIOUSLY SHIPPING ANY BEATLES, TURNING ANY BEATLES INTO TWINK BECAUSE ITS YOUR "STYLE".
+
+NO MEANS NOTHING: SHIPPING MC AND RADEK. (I CAN ACCEPT IF ITS YUME)
 
 <img width="400" height="32" alt="image" src="https://github.com/user-attachments/assets/de1f35b1-15b6-4575-b1f7-c2ba5a91d6f1" /><img width="400" height="32" alt="image" src="https://github.com/user-attachments/assets/de1f35b1-15b6-4575-b1f7-c2ba5a91d6f1" />
 
@@ -47,6 +49,8 @@ Proper introduction:
 𝐿𝐴𝑁𝐺𝑈𝐴𝐺𝐸: 𝑪𝑵 / 𝑬𝑵𝑮!
 
 Hii thanks for reading my Github ^^, Im Rick/Kyle/R. im in many fandoms and i enjoy cosplaying:)) i don't mind if you're problematic or anything as long as you respect privacy and bounderies. And no please don't ship me with any of my friends because me and them sit close in ponytown thats really weird ^^". Im already taken by someone else so thank you for understanding:) i don't mind to be your friends so don't be shy! im kinda introvert so i don't interact a lot^^. Please also know that i won't give out my discord, instagarm, tiktok user that easily unless we're talking a lot for days and being really good friends.
+
+MAIN INTERESTS: Hotline miami, Guts and blackpower, The Beatles (still new), jjba (still new), TF2, madness combat, No Means Nothing.
 
 𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢
 
